@@ -1,4 +1,4 @@
-### Improvements coming in the next update are listed here.
+### Improvements coming in v1.2 are listed below.
 
 * Added ripple to buttons. Includes the FAB.
 * Buttons can now be colored.
